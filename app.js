@@ -176,7 +176,7 @@ async function finish(kind) {
   }
   if (deleteRequested) await send({ pid: PID, event: 'delete_requested', iso: RESULT.meta.ended_iso, version: CONFIG.VERSION });
   else await send({ pid: PID, event: 'complete', result: RESULT });
-  finalScreen('참여해 주셔서 감사합니다. 잠시 후 다음 화면으로 이동합니다.');
+  finalScreen(CONFIG.REDIRECT_COMPLETE ? '참여해 주셔서 감사합니다. 잠시 후 다음 화면으로 이동합니다.' : '참여해 주셔서 감사합니다. 이 창을 닫으셔도 됩니다.');
   if (CONFIG.REDIRECT_COMPLETE) setTimeout(() => { location.href = CONFIG.REDIRECT_COMPLETE + (CONFIG.REDIRECT_COMPLETE.includes('?') ? '&' : '?') + 'uid=' + encodeURIComponent(PID); }, 2500);
 }
 
