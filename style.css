@@ -1,0 +1,17 @@
+html,body{word-break:keep-all;overflow-wrap:anywhere;background:#fff;color:#222;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:17px;line-height:1.65}
+#jspsych-content{max-width:720px;text-align:left;margin:0 auto;padding:12px 16px}
+.jspsych-display-element{min-height:100vh}
+h3{font-size:18px;margin:22px 0 6px}
+p{margin:6px 0}
+.ind{margin-left:1.2em}
+.box{border:1px solid #bbb;background:#f6f6f6;border-radius:6px;padding:14px 16px;margin:10px 0}
+.scroll{max-height:55vh;overflow:auto;border:1px solid #ccc;border-radius:6px;padding:10px 14px;background:#fafafa}
+.q{font-weight:bold;margin-top:14px}
+label.opt{display:block;padding:8px 10px;margin:4px 0;border:1px solid #ccc;border-radius:6px;cursor:pointer}
+label.opt input{margin-right:8px}
+textarea{width:100%;min-height:150px;font:inherit;padding:8px;box-sizing:border-box}
+.pair{display:flex;gap:10px;flex-wrap:wrap}
+.pair>div{flex:1 1 280px;white-space:pre-wrap}
+#jspsych-html-button-response-btngroup{margin-top:14px}
+.jspsych-btn{font:inherit;padding:10px 22px;margin:6px;min-width:110px}
+.jspsych-btn[disabled]{opacity:.45}
