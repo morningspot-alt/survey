@@ -1,6 +1,6 @@
 /* 조건의존적 인지 지표 파일럿 — 온라인 조사 페이지 (jsPsych 8) */
 const CONFIG = {
-  ENDPOINT: '',            // 응답 저장 주소(Google Apps Script 웹앱 URL). 비어 있으면 저장하지 않음
+  ENDPOINT: 'https://script.google.com/macros/s/AKfycby9anHHlfa8glSMIOsFfgaVCuGJb95RUTjp0seg1X_IoPT2DoaDP2tqYLOe-Pn4CBDY/exec',  // 응답 저장 주소(Google Apps Script 웹앱 URL)
   REDIRECT_COMPLETE: '',   // 업체가 주는 완료 주소
   REDIRECT_SCREENOUT: '',  // 업체가 주는 스크린아웃(동의 거부 등) 주소
   VERSION: '1.0'
